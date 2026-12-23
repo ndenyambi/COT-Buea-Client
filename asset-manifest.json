@@ -1,0 +1,25 @@
+{
+  "files": {
+    "main.css": "/COT-Buea-Client/static/css/main.198c48b2.chunk.css",
+    "main.js": "/COT-Buea-Client/static/js/main.3a9ce5ae.chunk.js",
+    "main.js.map": "/COT-Buea-Client/static/js/main.3a9ce5ae.chunk.js.map",
+    "runtime-main.js": "/COT-Buea-Client/static/js/runtime-main.d0e8e863.js",
+    "runtime-main.js.map": "/COT-Buea-Client/static/js/runtime-main.d0e8e863.js.map",
+    "static/js/2.61da0f46.chunk.js": "/COT-Buea-Client/static/js/2.61da0f46.chunk.js",
+    "static/js/2.61da0f46.chunk.js.map": "/COT-Buea-Client/static/js/2.61da0f46.chunk.js.map",
+    "static/js/3.17a066ae.chunk.js": "/COT-Buea-Client/static/js/3.17a066ae.chunk.js",
+    "static/js/3.17a066ae.chunk.js.map": "/COT-Buea-Client/static/js/3.17a066ae.chunk.js.map",
+    "index.html": "/COT-Buea-Client/index.html",
+    "static/css/main.198c48b2.chunk.css.map": "/COT-Buea-Client/static/css/main.198c48b2.chunk.css.map",
+    "static/js/2.61da0f46.chunk.js.LICENSE.txt": "/COT-Buea-Client/static/js/2.61da0f46.chunk.js.LICENSE.txt",
+    "static/media/empty.7747d5a5.jpg": "/COT-Buea-Client/static/media/empty.7747d5a5.jpg",
+    "static/media/ndetek-logo.c5ba5a83.png": "/COT-Buea-Client/static/media/ndetek-logo.c5ba5a83.png",
+    "static/media/people.2d7bc3f8.jpg": "/COT-Buea-Client/static/media/people.2d7bc3f8.jpg"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.d0e8e863.js",
+    "static/js/2.61da0f46.chunk.js",
+    "static/css/main.198c48b2.chunk.css",
+    "static/js/main.3a9ce5ae.chunk.js"
+  ]
+}
